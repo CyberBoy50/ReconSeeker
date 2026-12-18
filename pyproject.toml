@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "reconseeker"
+version = "1.0.0"
+description = "Scope-guarded web reconnaissance in pure Python: DNS, subdomains, ports, HTTP headers, paths. No Nmap, no API keys."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+[project.scripts]
+reconseeker = "reconseeker.__main__:main"
+[tool.setuptools]
+packages = ["reconseeker"]
